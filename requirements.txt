@@ -1,0 +1,9 @@
+numpy
+opencv-python-headless
+scipy
+scikit-image
+
+# SAM backend (installed by setup_sam.sh, or manually):
+# torch
+# torchvision
+# segment-anything
