@@ -4,4 +4,4 @@
 /run*
 /archive
 /weights
-/__pycache__
+__pycache__
