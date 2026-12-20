@@ -1,4 +1,7 @@
 /.venv
 /dataset*
 /out*
-/runs
+/run*
+/archive
+/weights
+/__pycache__
